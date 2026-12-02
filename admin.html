@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin – rețea service FOTON</title>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<p id="l" style="font-family:Arial,sans-serif;text-align:center;margin-top:80px;color:#555">Se încarcă…</p>
+<script>
+/* Pagina reală se încarcă din Google Drive (prin Apps Script), ca să poată fi actualizată fără modificări aici. */
+fetch('https://script.google.com/macros/s/AKfycbytHpPZ7idB2RaHyvj_MR_5y1A9nU-KRkaElSZ0eUckLlyrZD9l2dzF8YXU8U0TNhGtpg/exec?asset=admin&t=' + Date.now())
+  .then(function (r) { return r.text(); })
+  .then(function (h) { if (h.indexOf('<html') < 0) throw new Error('raspuns invalid'); document.open(); document.write(h); document.close(); })
+  .catch(function () { document.getElementById('l').textContent = 'Nu am putut încărca pagina. Verificați conexiunea și reîncărcați.'; });
+</script>
+</body>
+</html>
